@@ -1,4 +1,6 @@
-export const tools = [
+import { Tool } from "@/types/tool";
+
+export const tools: Tool[] = [
   {
     id: "jpg-to-png",
     name: "JPG to PNG",
